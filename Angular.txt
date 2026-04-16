@@ -1,0 +1,30 @@
+Angular
+
+on ATU PC:
+- npm install -g @angular/cli@17.1.0
+- set PATH=%PATH%;c:\users\L00177249\AppData\Roaming\npmng version
+- ng create hello-world
+- cd hello-world
+- ng serve
+
+- needed to add package.json with "type": "module" and file extension to import statement to be able to import a module/class (Bank Account)
+
+q + enter to quit
+
+
+Angular first looks at main.ts. Not somewhere you'll ever actually write code
+bootstrapApplication tells website to begin launching component called AppComponent. Main component that starts the website. 
+This is all in app folder. 4 files beginning with app.component. 
+3 things every component has: typescript class, html template, css styles.
+Every component is a class. Has own data, HTML template, and logic
+In every ts file you have
+1. the imports
+2. the decorator
+3. the class 
+the data of the class is any variables you declare in the class.
+the logic is any methods
+
+Every angular app has the root component/AppComponent, from which you can construct other sub-components
+
+@ decorator: describes features of component. It's a json object. 
+Selector: app-root. refers to the component you're trying to draw. If you look in index.html, it's a basic ass page but has <app-root></app-root> in the body. Refers to app module. 
